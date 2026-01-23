@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Cyklic 2026 Palette */
+    --diamond-black: #000000;
+    --stealth-gray: #111111;
+    --apple-white: #f5f5f7;
+    --tesla-red: #cc0000;
+    --lagos-blue: #0066ff;
+    --glass-border: rgba(255, 255, 255, 0.1);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    @apply antialiased;
+  }
+
+  body {
+    @apply bg-white text-slate-900 overflow-x-hidden;
+    font-feature-settings: "ss01", "ss02", "cv01", "cv11";
+  }
+
+  /* Minimalist Webkit Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-300 rounded-full hover:bg-slate-400 transition-colors;
+  }
+}
+
+@layer components {
+  /* Apple-Style "Liquid Glass" Utility */
+  .glass-apple {
+    @apply backdrop-blur-2xl bg-white/70 border border-white/20 shadow-[0_8px_32px_rgba(0,0,0,0.05)];
+    -webkit-backdrop-filter: blur(24px);
+  }
+
+  .glass-dark {
+    @apply backdrop-blur-2xl bg-black/40 border border-white/10 shadow-2xl;
+    -webkit-backdrop-filter: blur(24px);
+  }
+
+  /* Tesla-Style Button HUD */
+  .btn-tesla {
+    @apply relative overflow-hidden bg-black text-white px-8 py-4 rounded-full 
+           font-bold uppercase text-[10px] tracking-[0.3em] transition-all 
+           hover:scale-[1.02] active:scale-[0.98] hover:shadow-[0_0_20px_rgba(255,255,255,0.15)];
+  }
+
+  /* Kinetic Typography Helper */
+  .kinetic-text {
+    @apply inline-block transition-transform duration-700 ease-out;
+  }
+}
+
+@layer utilities {
+  /* Cinematic Reveal Animations */
+  .reveal-up {
+    animation: revealUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .reveal-fade {
+    animation: fadeIn 1.2s ease-out forwards;
+  }
+
+  @keyframes revealUp {
+    0% { opacity: 0; transform: translateY(40px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+
+  /* Lagos Sun Glow (Subtle accent for Blue/Red) */
+  .glow-blue {
+    box-shadow: 0 0 40px -10px rgba(0, 102, 255, 0.3);
+  }
+  
+  .glow-red {
+    box-shadow: 0 0 40px -10px rgba(204, 0, 0, 0.3);
+  }
+}
