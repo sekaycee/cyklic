@@ -1,8 +1,8 @@
-import { useState } from 'react'
+// import { useState } from 'react'
 import { MessageSquare, Phone, MapPin, Send, ArrowUpRight, Clock } from 'lucide-react'
 
 const Contact = () => {
-  const [formState, setFormState] = useState({ name: '', email: '', model: 'Island', message: '' })
+  // const [formState, setFormState] = useState({ name: '', email: '', model: 'Island', message: '' })
 
   return (
     <div className="bg-[#f5f5f7] min-h-screen pt-32 pb-20 px-6">

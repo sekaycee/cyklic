@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from "react"
 import { Link } from "react-router"
-import { ArrowLeft, ArrowRight, Check, Map, RotateCcw, Shield, ShoppingBag, Sparkles, X, Zap } from "lucide-react"
+import { ArrowLeft, ArrowRight, Map, RotateCcw, Shield, ShoppingBag, Sparkles, X, Zap } from "lucide-react"
 
 /* const BikeFinderOld = () => {
   const [step, setStep] = useState(0)
@@ -130,7 +130,7 @@ const BikeFinder = ({ isOpen, onClose }: { isOpen: boolean; onClose: () => void 
     }
   }
   
-  const [isSaved, setIsSaved] = useState(false)
+  /* const [isSaved, setIsSaved] = useState(false)
 
   const handleSave = () => {
     setIsSaved(true)
@@ -138,7 +138,7 @@ const BikeFinder = ({ isOpen, onClose }: { isOpen: boolean; onClose: () => void 
       setIsSaved(false)
       onClose()
     }, 1500)
-  }
+  } */
 
   if (!isOpen) return null
 
